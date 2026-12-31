@@ -164,13 +164,8 @@ The application will open in your browser.
 - Automated business reports.
 - Integration with additional retail stores.
 
-## 12. Project Demo
 
-**GitHub Repository:** [Add your repository link]
-
-**Project Demo Video:** [Add your demo video link]
-
-## 13. Conclusion
+## 12. Conclusion
 
 RetailBrain AI – Bake Bliss demonstrates how Python, data analytics, and interactive application development can be combined to solve practical retail business problems.
 
